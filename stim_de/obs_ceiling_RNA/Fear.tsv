@@ -1,0 +1,283 @@
+dataset	pseudobulk	cls	group	n_metacells	n_all	n_de	r_half_all	ceiling_all	sqrt_ceiling_all	r_half_DE	ceiling_DE	sqrt_ceiling_DE
+Fear	group12-pseudobulk0	MGEGaba	48hr_Trap	3	309	0	0.8768	0.9344	0.9666			
+Fear	group12-pseudobulk1	MGEGaba	48hr_Trap	3	309	0	0.7863	0.8803	0.9383			
+Fear	group12-pseudobulk10	MGEGaba	48hr_Trap	3	309	0	0.9017	0.9483	0.9738			
+Fear	group12-pseudobulk12	MGEGaba	48hr_Trap	2	309	0	0.8682	0.9295	0.9641			
+Fear	group12-pseudobulk16	MGEGaba	48hr_Trap	4	309	0	0.8745	0.9330	0.9659			
+Fear	group12-pseudobulk17	MGEGaba	48hr_Trap	2	309	0	0.8482	0.9179	0.9581			
+Fear	group12-pseudobulk19	MGEGaba	48hr_Trap	3	309	0	0.8783	0.9352	0.9670			
+Fear	group12-pseudobulk20	MGEGaba	48hr_Trap	2	309	0	0.9361	0.9670	0.9834			
+Fear	group12-pseudobulk23	MGEGaba	48hr_Trap	2	309	0	0.8516	0.9199	0.9591			
+Fear	group12-pseudobulk26	MGEGaba	48hr_Trap	2	309	0	0.9022	0.9486	0.9740			
+Fear	group12-pseudobulk5	MGEGaba	48hr_Trap	2	309	0	0.8602	0.9248	0.9617			
+Fear	group13-pseudobulk0	MGEGaba	10d_Trap	2	318	4	0.8642	0.9272	0.9629			
+Fear	group13-pseudobulk10	MGEGaba	10d_Trap	2	318	4	0.8148	0.8979	0.9476			
+Fear	group13-pseudobulk11	MGEGaba	10d_Trap	2	318	4	0.9232	0.9601	0.9798			
+Fear	group13-pseudobulk13	MGEGaba	10d_Trap	2	318	4	0.8941	0.9441	0.9717			
+Fear	group13-pseudobulk14	MGEGaba	10d_Trap	3	318	4	0.8587	0.9240	0.9612			
+Fear	group13-pseudobulk2	MGEGaba	10d_Trap	3	318	4	0.9240	0.9605	0.9801			
+Fear	group13-pseudobulk22	MGEGaba	10d_Trap	3	318	4	0.8943	0.9442	0.9717			
+Fear	group13-pseudobulk7	MGEGaba	10d_Trap	3	318	4	0.9028	0.9489	0.9741			
+Fear	group13-pseudobulk8	MGEGaba	10d_Trap	3	318	4	0.8644	0.9272	0.9629			
+Fear	group13-pseudobulk9	MGEGaba	10d_Trap	4	318	4	0.8861	0.9396	0.9693			
+Fear	group14-pseudobulk1	MGEGaba	24hr_Trap	2	346	3	0.9425	0.9704	0.9851			
+Fear	group14-pseudobulk10	MGEGaba	24hr_Trap	4	346	3	0.8906	0.9421	0.9706			
+Fear	group14-pseudobulk11	MGEGaba	24hr_Trap	4	346	3	0.8982	0.9464	0.9728			
+Fear	group14-pseudobulk12	MGEGaba	24hr_Trap	2	346	3	0.9067	0.9511	0.9752			
+Fear	group14-pseudobulk14	MGEGaba	24hr_Trap	4	346	3	0.9234	0.9602	0.9799			
+Fear	group14-pseudobulk4	MGEGaba	24hr_Trap	2	346	3	0.9060	0.9507	0.9750			
+Fear	group18-pseudobulk1	CA3	10d_Trap	3	307	2	0.9394	0.9687	0.9842			
+Fear	group18-pseudobulk11	CA3	10d_Trap	4	307	2	0.9390	0.9685	0.9841			
+Fear	group18-pseudobulk12	CA3	10d_Trap	2	307	2	0.9598	0.9795	0.9897			
+Fear	group18-pseudobulk13	CA3	10d_Trap	3	307	2	0.9333	0.9655	0.9826			
+Fear	group18-pseudobulk14	CA3	10d_Trap	2	307	2	0.9453	0.9719	0.9858			
+Fear	group18-pseudobulk15	CA3	10d_Trap	4	307	2	0.9471	0.9728	0.9863			
+Fear	group18-pseudobulk16	CA3	10d_Trap	2	307	2	0.9339	0.9658	0.9828			
+Fear	group18-pseudobulk20	CA3	10d_Trap	2	307	2	0.9435	0.9710	0.9854			
+Fear	group18-pseudobulk22	CA3	10d_Trap	2	307	2	0.9473	0.9729	0.9864			
+Fear	group18-pseudobulk24	CA3	10d_Trap	2	307	2	0.9221	0.9595	0.9795			
+Fear	group18-pseudobulk26	CA3	10d_Trap	3	307	2	0.9472	0.9729	0.9864			
+Fear	group18-pseudobulk27	CA3	10d_Trap	4	307	2	0.9057	0.9505	0.9749			
+Fear	group18-pseudobulk28	CA3	10d_Trap	2	307	2	0.9573	0.9782	0.9890			
+Fear	group18-pseudobulk31	CA3	10d_Trap	2	307	2	0.9420	0.9701	0.9849			
+Fear	group18-pseudobulk32	CA3	10d_Trap	2	307	2	0.9341	0.9659	0.9828			
+Fear	group18-pseudobulk34	CA3	10d_Trap	2	307	2	0.9331	0.9654	0.9825			
+Fear	group18-pseudobulk35	CA3	10d_Trap	3	307	2	0.8507	0.9193	0.9588			
+Fear	group18-pseudobulk36	CA3	10d_Trap	2	307	2	0.9480	0.9733	0.9866			
+Fear	group18-pseudobulk37	CA3	10d_Trap	2	307	2	0.9446	0.9715	0.9856			
+Fear	group18-pseudobulk42	CA3	10d_Trap	2	307	2	0.9088	0.9522	0.9758			
+Fear	group18-pseudobulk43	CA3	10d_Trap	2	307	2	0.9263	0.9618	0.9807			
+Fear	group18-pseudobulk45	CA3	10d_Trap	2	307	2	0.9524	0.9756	0.9877			
+Fear	group18-pseudobulk46	CA3	10d_Trap	2	307	2	0.9451	0.9718	0.9858			
+Fear	group18-pseudobulk47	CA3	10d_Trap	2	307	2	0.9512	0.9750	0.9874			
+Fear	group18-pseudobulk54	CA3	10d_Trap	3	307	2	0.8787	0.9354	0.9672			
+Fear	group18-pseudobulk55	CA3	10d_Trap	2	307	2	0.9247	0.9609	0.9802			
+Fear	group18-pseudobulk56	CA3	10d_Trap	4	307	2	0.9377	0.9679	0.9838			
+Fear	group18-pseudobulk57	CA3	10d_Trap	2	307	2	0.9494	0.9741	0.9869			
+Fear	group18-pseudobulk60	CA3	10d_Trap	3	307	2	0.9303	0.9639	0.9818			
+Fear	group18-pseudobulk8	CA3	10d_Trap	2	307	2	0.9401	0.9691	0.9844			
+Fear	group19-pseudobulk1	CA3	24hr_Trap	2	327	5	0.9489	0.9738	0.9868	0.8820	0.9373	0.9681
+Fear	group19-pseudobulk10	CA3	24hr_Trap	3	327	5	0.9418	0.9700	0.9849	0.9338	0.9658	0.9827
+Fear	group19-pseudobulk11	CA3	24hr_Trap	3	327	5	0.9275	0.9624	0.9810	0.5034	0.6697	0.8184
+Fear	group19-pseudobulk15	CA3	24hr_Trap	3	327	5	0.9105	0.9531	0.9763	0.1080	0.1949	0.4415
+Fear	group19-pseudobulk16	CA3	24hr_Trap	3	327	5	0.9357	0.9668	0.9833	0.7375	0.8489	0.9214
+Fear	group19-pseudobulk17	CA3	24hr_Trap	3	327	5	0.9400	0.9691	0.9844	0.6973	0.8217	0.9065
+Fear	group19-pseudobulk18	CA3	24hr_Trap	4	327	5	0.9070	0.9512	0.9753	0.9589	0.9790	0.9895
+Fear	group19-pseudobulk22	CA3	24hr_Trap	5	327	5	0.9308	0.9642	0.9819	0.6570	0.7930	0.8905
+Fear	group19-pseudobulk25	CA3	24hr_Trap	3	327	5	0.9326	0.9651	0.9824	0.9559	0.9775	0.9887
+Fear	group19-pseudobulk26	CA3	24hr_Trap	2	327	5	0.9478	0.9732	0.9865	0.8476	0.9175	0.9579
+Fear	group19-pseudobulk28	CA3	24hr_Trap	6	327	5	0.9455	0.9720	0.9859	0.8142	0.8976	0.9474
+Fear	group19-pseudobulk3	CA3	24hr_Trap	2	327	5	0.9447	0.9716	0.9857	0.9647	0.9820	0.9910
+Fear	group19-pseudobulk30	CA3	24hr_Trap	2	327	5	0.9370	0.9675	0.9836	0.5634	0.7207	0.8490
+Fear	group19-pseudobulk31	CA3	24hr_Trap	2	327	5	0.9515	0.9752	0.9875	0.9792	0.9895	0.9947
+Fear	group19-pseudobulk38	CA3	24hr_Trap	4	327	5	0.9414	0.9698	0.9848	0.5995	0.7496	0.8658
+Fear	group19-pseudobulk40	CA3	24hr_Trap	2	327	5	0.9428	0.9706	0.9852	0.0314	0.0608	0.2466
+Fear	group19-pseudobulk42	CA3	24hr_Trap	2	327	5	0.9538	0.9764	0.9881	0.9852	0.9926	0.9963
+Fear	group19-pseudobulk45	CA3	24hr_Trap	3	327	5	0.9417	0.9700	0.9849	0.9412	0.9697	0.9847
+Fear	group19-pseudobulk5	CA3	24hr_Trap	2	327	5	0.9444	0.9714	0.9856	0.0583	0.1102	0.3320
+Fear	group19-pseudobulk51	CA3	24hr_Trap	2	327	5	0.9499	0.9743	0.9871	0.9677	0.9836	0.9918
+Fear	group19-pseudobulk54	CA3	24hr_Trap	3	327	5	0.9498	0.9742	0.9870	0.8706	0.9308	0.9648
+Fear	group19-pseudobulk55	CA3	24hr_Trap	2	327	5	0.9464	0.9724	0.9861	0.8741	0.9328	0.9658
+Fear	group19-pseudobulk59	CA3	24hr_Trap	5	327	5	0.8998	0.9473	0.9733	0.3414	0.5090	0.7134
+Fear	group19-pseudobulk6	CA3	24hr_Trap	3	327	5	0.9318	0.9647	0.9822	0.7423	0.8521	0.9231
+Fear	group19-pseudobulk60	CA3	24hr_Trap	3	327	5	0.9507	0.9747	0.9873	0.8670	0.9288	0.9637
+Fear	group19-pseudobulk62	CA3	24hr_Trap	2	327	5	0.9387	0.9684	0.9841	0.2459	0.3948	0.6283
+Fear	group19-pseudobulk63	CA3	24hr_Trap	2	327	5	0.9375	0.9677	0.9837	0.6633	0.7976	0.8931
+Fear	group19-pseudobulk65	CA3	24hr_Trap	3	327	5	0.9520	0.9754	0.9876	0.9710	0.9853	0.9926
+Fear	group19-pseudobulk69	CA3	24hr_Trap	2	327	5	0.9496	0.9741	0.9870	0.2891	0.4485	0.6697
+Fear	group19-pseudobulk7	CA3	24hr_Trap	2	327	5	0.9345	0.9661	0.9829	0.1634	0.2810	0.5301
+Fear	group20-pseudobulk13	CA3	48hr_Trap	2	291	3	0.9164	0.9564	0.9779			
+Fear	group20-pseudobulk15	CA3	48hr_Trap	2	291	3	0.9315	0.9645	0.9821			
+Fear	group20-pseudobulk16	CA3	48hr_Trap	5	291	3	0.9341	0.9659	0.9828			
+Fear	group20-pseudobulk17	CA3	48hr_Trap	2	291	3	0.9252	0.9611	0.9804			
+Fear	group20-pseudobulk18	CA3	48hr_Trap	3	291	3	0.9301	0.9638	0.9817			
+Fear	group20-pseudobulk19	CA3	48hr_Trap	3	291	3	0.9227	0.9598	0.9797			
+Fear	group20-pseudobulk21	CA3	48hr_Trap	2	291	3	0.9237	0.9603	0.9800			
+Fear	group20-pseudobulk24	CA3	48hr_Trap	3	291	3	0.9293	0.9634	0.9815			
+Fear	group20-pseudobulk25	CA3	48hr_Trap	2	291	3	0.9421	0.9702	0.9850			
+Fear	group20-pseudobulk26	CA3	48hr_Trap	2	291	3	0.9204	0.9586	0.9791			
+Fear	group20-pseudobulk27	CA3	48hr_Trap	3	291	3	0.9361	0.9670	0.9834			
+Fear	group20-pseudobulk3	CA3	48hr_Trap	2	291	3	0.9290	0.9632	0.9814			
+Fear	group20-pseudobulk30	CA3	48hr_Trap	3	291	3	0.8834	0.9381	0.9685			
+Fear	group20-pseudobulk33	CA3	48hr_Trap	3	291	3	0.9279	0.9626	0.9811			
+Fear	group20-pseudobulk34	CA3	48hr_Trap	2	291	3	0.9240	0.9605	0.9801			
+Fear	group20-pseudobulk38	CA3	48hr_Trap	2	291	3	0.9163	0.9563	0.9779			
+Fear	group20-pseudobulk42	CA3	48hr_Trap	3	291	3	0.8957	0.9450	0.9721			
+Fear	group20-pseudobulk44	CA3	48hr_Trap	3	291	3	0.8949	0.9445	0.9719			
+Fear	group20-pseudobulk45	CA3	48hr_Trap	3	291	3	0.9241	0.9606	0.9801			
+Fear	group20-pseudobulk49	CA3	48hr_Trap	2	291	3	0.9202	0.9584	0.9790			
+Fear	group20-pseudobulk5	CA3	48hr_Trap	2	291	3	0.9540	0.9765	0.9882			
+Fear	group20-pseudobulk53	CA3	48hr_Trap	3	291	3	0.9187	0.9576	0.9786			
+Fear	group20-pseudobulk54	CA3	48hr_Trap	2	291	3	0.9074	0.9514	0.9754			
+Fear	group20-pseudobulk57	CA3	48hr_Trap	3	291	3	0.8671	0.9288	0.9637			
+Fear	group20-pseudobulk6	CA3	48hr_Trap	2	291	3	0.9243	0.9606	0.9801			
+Fear	group20-pseudobulk63	CA3	48hr_Trap	3	291	3	0.9249	0.9610	0.9803			
+Fear	group20-pseudobulk66	CA3	48hr_Trap	2	291	3	0.9235	0.9602	0.9799			
+Fear	group20-pseudobulk67	CA3	48hr_Trap	2	291	3	0.9175	0.9570	0.9782			
+Fear	group20-pseudobulk71	CA3	48hr_Trap	3	291	3	0.8719	0.9316	0.9652			
+Fear	group20-pseudobulk9	CA3	48hr_Trap	2	291	3	0.8763	0.9341	0.9665			
+Fear	group24-pseudobulk0	CA1	10d_Trap	2	296	0	0.8911	0.9424	0.9708			
+Fear	group24-pseudobulk1	CA1	10d_Trap	3	296	0	0.8837	0.9383	0.9687			
+Fear	group24-pseudobulk10	CA1	10d_Trap	6	296	0	0.9017	0.9483	0.9738			
+Fear	group24-pseudobulk12	CA1	10d_Trap	3	296	0	0.9311	0.9643	0.9820			
+Fear	group24-pseudobulk13	CA1	10d_Trap	3	296	0	0.9281	0.9627	0.9812			
+Fear	group24-pseudobulk16	CA1	10d_Trap	3	296	0	0.9126	0.9543	0.9769			
+Fear	group24-pseudobulk19	CA1	10d_Trap	3	296	0	0.9252	0.9611	0.9804			
+Fear	group24-pseudobulk5	CA1	10d_Trap	5	296	0	0.9219	0.9594	0.9795			
+Fear	group24-pseudobulk8	CA1	10d_Trap	3	296	0	0.8951	0.9447	0.9719			
+Fear	group25-pseudobulk12	CA1	24hr_Trap	5	318	2	0.9410	0.9696	0.9847			
+Fear	group25-pseudobulk13	CA1	24hr_Trap	2	318	2	0.9090	0.9523	0.9759			
+Fear	group25-pseudobulk16	CA1	24hr_Trap	3	318	2	0.9350	0.9664	0.9831			
+Fear	group25-pseudobulk17	CA1	24hr_Trap	3	318	2	0.9108	0.9533	0.9764			
+Fear	group25-pseudobulk18	CA1	24hr_Trap	3	318	2	0.8849	0.9389	0.9690			
+Fear	group25-pseudobulk19	CA1	24hr_Trap	2	318	2	0.9306	0.9641	0.9819			
+Fear	group25-pseudobulk2	CA1	24hr_Trap	2	318	2	0.8991	0.9469	0.9731			
+Fear	group25-pseudobulk24	CA1	24hr_Trap	8	318	2	0.9330	0.9653	0.9825			
+Fear	group25-pseudobulk6	CA1	24hr_Trap	5	318	2	0.9269	0.9621	0.9808			
+Fear	group26-pseudobulk1	CA1	48hr_Trap	3	282	0	0.8641	0.9271	0.9628			
+Fear	group26-pseudobulk12	CA1	48hr_Trap	4	282	0	0.9149	0.9556	0.9775			
+Fear	group26-pseudobulk14	CA1	48hr_Trap	3	282	0	0.9006	0.9477	0.9735			
+Fear	group26-pseudobulk15	CA1	48hr_Trap	3	282	0	0.9035	0.9493	0.9743			
+Fear	group26-pseudobulk18	CA1	48hr_Trap	4	282	0	0.9248	0.9609	0.9803			
+Fear	group26-pseudobulk25	CA1	48hr_Trap	3	282	0	0.9155	0.9559	0.9777			
+Fear	group26-pseudobulk27	CA1	48hr_Trap	3	282	0	0.8939	0.9440	0.9716			
+Fear	group26-pseudobulk28	CA1	48hr_Trap	2	282	0	0.8947	0.9444	0.9718			
+Fear	group26-pseudobulk3	CA1	48hr_Trap	5	282	0	0.8996	0.9472	0.9732			
+Fear	group26-pseudobulk31	CA1	48hr_Trap	3	282	0	0.9043	0.9497	0.9745			
+Fear	group26-pseudobulk4	CA1	48hr_Trap	3	282	0	0.8890	0.9412	0.9702			
+Fear	group26-pseudobulk7	CA1	48hr_Trap	3	282	0	0.9022	0.9486	0.9740			
+Fear	group30-pseudobulk13	SUBGlut	24hr_Trap	4	336	13	0.9315	0.9646	0.9821	0.9430	0.9707	0.9852
+Fear	group30-pseudobulk15	SUBGlut	24hr_Trap	2	336	13	0.9435	0.9710	0.9854	0.8688	0.9298	0.9643
+Fear	group30-pseudobulk17	SUBGlut	24hr_Trap	3	336	13	0.9467	0.9726	0.9862	0.8853	0.9391	0.9691
+Fear	group30-pseudobulk19	SUBGlut	24hr_Trap	5	336	13	0.9442	0.9713	0.9855	0.9139	0.9550	0.9773
+Fear	group30-pseudobulk2	SUBGlut	24hr_Trap	6	336	13	0.9559	0.9774	0.9887	0.9364	0.9671	0.9834
+Fear	group30-pseudobulk20	SUBGlut	24hr_Trap	3	336	13	0.9533	0.9761	0.9880	0.9118	0.9539	0.9767
+Fear	group30-pseudobulk22	SUBGlut	24hr_Trap	3	336	13	0.9142	0.9552	0.9773	0.8169	0.8992	0.9483
+Fear	group30-pseudobulk26	SUBGlut	24hr_Trap	4	336	13	0.9450	0.9717	0.9858	0.9169	0.9567	0.9781
+Fear	group30-pseudobulk34	SUBGlut	24hr_Trap	2	336	13	0.9483	0.9735	0.9867	0.9118	0.9539	0.9767
+Fear	group30-pseudobulk38	SUBGlut	24hr_Trap	6	336	13	0.9449	0.9717	0.9857	0.9278	0.9625	0.9811
+Fear	group30-pseudobulk39	SUBGlut	24hr_Trap	2	336	13	0.9396	0.9688	0.9843	0.8675	0.9290	0.9639
+Fear	group30-pseudobulk41	SUBGlut	24hr_Trap	2	336	13	0.9395	0.9688	0.9843	0.9170	0.9567	0.9781
+Fear	group30-pseudobulk42	SUBGlut	24hr_Trap	3	336	13	0.9203	0.9585	0.9790	0.9073	0.9514	0.9754
+Fear	group30-pseudobulk43	SUBGlut	24hr_Trap	2	336	13	0.9125	0.9543	0.9769	0.6307	0.7735	0.8795
+Fear	group30-pseudobulk46	SUBGlut	24hr_Trap	2	336	13	0.9438	0.9711	0.9854	0.9164	0.9564	0.9780
+Fear	group30-pseudobulk47	SUBGlut	24hr_Trap	3	336	13	0.8310	0.9077	0.9527	0.8172	0.8994	0.9484
+Fear	group30-pseudobulk8	SUBGlut	24hr_Trap	3	336	13	0.8616	0.9257	0.9621	0.8474	0.9174	0.9578
+Fear	group31-pseudobulk0	SUBGlut	10d_Trap	3	311	9	0.8946	0.9444	0.9718	0.7899	0.8826	0.9395
+Fear	group31-pseudobulk10	SUBGlut	10d_Trap	3	311	9	0.9273	0.9623	0.9810	0.8641	0.9271	0.9629
+Fear	group31-pseudobulk12	SUBGlut	10d_Trap	3	311	9	0.8443	0.9156	0.9569	0.2749	0.4313	0.6567
+Fear	group31-pseudobulk18	SUBGlut	10d_Trap	3	311	9	0.9059	0.9506	0.9750	0.6764	0.8070	0.8983
+Fear	group31-pseudobulk21	SUBGlut	10d_Trap	3	311	9	0.8805	0.9364	0.9677	0.4055	0.5770	0.7596
+Fear	group31-pseudobulk26	SUBGlut	10d_Trap	2	311	9	0.9219	0.9594	0.9795	0.8951	0.9447	0.9719
+Fear	group31-pseudobulk29	SUBGlut	10d_Trap	3	311	9	0.8973	0.9458	0.9725	0.7231	0.8393	0.9161
+Fear	group31-pseudobulk30	SUBGlut	10d_Trap	3	311	9	0.9279	0.9626	0.9811	0.6217	0.7667	0.8756
+Fear	group31-pseudobulk32	SUBGlut	10d_Trap	2	311	9	0.8976	0.9460	0.9726	0.7541	0.8598	0.9272
+Fear	group31-pseudobulk36	SUBGlut	10d_Trap	2	311	9	0.9210	0.9589	0.9792	0.7807	0.8768	0.9364
+Fear	group31-pseudobulk37	SUBGlut	10d_Trap	3	311	9	0.9329	0.9653	0.9825	0.8236	0.9033	0.9504
+Fear	group31-pseudobulk4	SUBGlut	10d_Trap	2	311	9	0.9103	0.9530	0.9762	0.6728	0.8044	0.8969
+Fear	group31-pseudobulk7	SUBGlut	10d_Trap	3	311	9	0.9031	0.9491	0.9742	0.8689	0.9299	0.9643
+Fear	group31-pseudobulk8	SUBGlut	10d_Trap	5	311	9	0.9025	0.9488	0.9740	0.7350	0.8473	0.9205
+Fear	group31-pseudobulk9	SUBGlut	10d_Trap	2	311	9	0.9251	0.9611	0.9803	0.7779	0.8751	0.9355
+Fear	group32-pseudobulk10	SUBGlut	48hr_Trap	6	290	3	0.8973	0.9459	0.9726			
+Fear	group32-pseudobulk11	SUBGlut	48hr_Trap	3	290	3	0.9165	0.9564	0.9780			
+Fear	group32-pseudobulk13	SUBGlut	48hr_Trap	3	290	3	0.9019	0.9484	0.9739			
+Fear	group32-pseudobulk17	SUBGlut	48hr_Trap	4	290	3	0.8997	0.9472	0.9732			
+Fear	group32-pseudobulk21	SUBGlut	48hr_Trap	3	290	3	0.8473	0.9173	0.9578			
+Fear	group32-pseudobulk26	SUBGlut	48hr_Trap	2	290	3	0.8951	0.9447	0.9719			
+Fear	group32-pseudobulk27	SUBGlut	48hr_Trap	3	290	3	0.9141	0.9551	0.9773			
+Fear	group32-pseudobulk29	SUBGlut	48hr_Trap	3	290	3	0.9316	0.9646	0.9821			
+Fear	group32-pseudobulk31	SUBGlut	48hr_Trap	2	290	3	0.8771	0.9345	0.9667			
+Fear	group32-pseudobulk32	SUBGlut	48hr_Trap	3	290	3	0.8967	0.9455	0.9724			
+Fear	group32-pseudobulk33	SUBGlut	48hr_Trap	2	290	3	0.9187	0.9576	0.9786			
+Fear	group32-pseudobulk35	SUBGlut	48hr_Trap	2	290	3	0.9252	0.9611	0.9804			
+Fear	group32-pseudobulk36	SUBGlut	48hr_Trap	3	290	3	0.9165	0.9564	0.9780			
+Fear	group32-pseudobulk4	SUBGlut	48hr_Trap	2	290	3	0.9331	0.9654	0.9825			
+Fear	group32-pseudobulk41	SUBGlut	48hr_Trap	3	290	3	0.9099	0.9528	0.9761			
+Fear	group32-pseudobulk44	SUBGlut	48hr_Trap	2	290	3	0.8452	0.9161	0.9571			
+Fear	group32-pseudobulk45	SUBGlut	48hr_Trap	3	290	3	0.8148	0.8980	0.9476			
+Fear	group32-pseudobulk5	SUBGlut	48hr_Trap	2	290	3	0.9162	0.9563	0.9779			
+Fear	group32-pseudobulk7	SUBGlut	48hr_Trap	2	290	3	0.9043	0.9498	0.9746			
+Fear	group36-pseudobulk0	PPPGlut	10d_Trap	4	287	6	0.8327	0.9087	0.9533	0.8512	0.9196	0.9590
+Fear	group36-pseudobulk1	PPPGlut	10d_Trap	3	287	6	0.9375	0.9678	0.9837	0.9213	0.9591	0.9793
+Fear	group36-pseudobulk12	PPPGlut	10d_Trap	5	287	6	0.9196	0.9581	0.9788	0.9378	0.9679	0.9838
+Fear	group36-pseudobulk15	PPPGlut	10d_Trap	3	287	6	0.8463	0.9167	0.9575	0.9165	0.9565	0.9780
+Fear	group36-pseudobulk17	PPPGlut	10d_Trap	3	287	6	0.8820	0.9373	0.9681	0.7322	0.8454	0.9195
+Fear	group36-pseudobulk2	PPPGlut	10d_Trap	3	287	6	0.8606	0.9251	0.9618	0.9212	0.9590	0.9793
+Fear	group36-pseudobulk21	PPPGlut	10d_Trap	5	287	6	0.8254	0.9043	0.9510	0.9653	0.9823	0.9911
+Fear	group36-pseudobulk24	PPPGlut	10d_Trap	4	287	6	0.8994	0.9471	0.9732	0.8835	0.9381	0.9686
+Fear	group36-pseudobulk25	PPPGlut	10d_Trap	3	287	6	0.8831	0.9379	0.9685	0.9869	0.9934	0.9967
+Fear	group36-pseudobulk26	PPPGlut	10d_Trap	2	287	6	0.8381	0.9119	0.9549	0.8732	0.9323	0.9656
+Fear	group36-pseudobulk33	PPPGlut	10d_Trap	2	287	6	0.8264	0.9049	0.9513	0.8193	0.9007	0.9490
+Fear	group36-pseudobulk37	PPPGlut	10d_Trap	4	287	6	0.9130	0.9545	0.9770	0.9193	0.9580	0.9788
+Fear	group36-pseudobulk38	PPPGlut	10d_Trap	2	287	6	0.8615	0.9256	0.9621	0.8307	0.9075	0.9526
+Fear	group36-pseudobulk41	PPPGlut	10d_Trap	3	287	6	0.9013	0.9481	0.9737	0.8931	0.9435	0.9713
+Fear	group36-pseudobulk43	PPPGlut	10d_Trap	5	287	6	0.9102	0.9530	0.9762	0.9166	0.9565	0.9780
+Fear	group36-pseudobulk44	PPPGlut	10d_Trap	3	287	6	0.8203	0.9013	0.9493	0.9418	0.9700	0.9849
+Fear	group36-pseudobulk45	PPPGlut	10d_Trap	5	287	6	0.8959	0.9451	0.9722	0.8984	0.9465	0.9729
+Fear	group36-pseudobulk49	PPPGlut	10d_Trap	3	287	6	0.8610	0.9253	0.9619	0.9398	0.9689	0.9843
+Fear	group36-pseudobulk52	PPPGlut	10d_Trap	3	287	6	0.8890	0.9412	0.9702	0.9568	0.9779	0.9889
+Fear	group36-pseudobulk54	PPPGlut	10d_Trap	3	287	6	0.9262	0.9617	0.9807	0.9329	0.9653	0.9825
+Fear	group37-pseudobulk11	PPPGlut	24hr_Trap	7	304	0	0.9313	0.9644	0.9821			
+Fear	group37-pseudobulk14	PPPGlut	24hr_Trap	3	304	0	0.9122	0.9541	0.9768			
+Fear	group37-pseudobulk15	PPPGlut	24hr_Trap	5	304	0	0.8867	0.9399	0.9695			
+Fear	group37-pseudobulk18	PPPGlut	24hr_Trap	5	304	0	0.8848	0.9389	0.9690			
+Fear	group37-pseudobulk22	PPPGlut	24hr_Trap	2	304	0	0.9232	0.9601	0.9798			
+Fear	group37-pseudobulk26	PPPGlut	24hr_Trap	3	304	0	0.8725	0.9319	0.9653			
+Fear	group37-pseudobulk27	PPPGlut	24hr_Trap	3	304	0	0.8072	0.8933	0.9452			
+Fear	group37-pseudobulk28	PPPGlut	24hr_Trap	3	304	0	0.8824	0.9375	0.9683			
+Fear	group37-pseudobulk3	PPPGlut	24hr_Trap	6	304	0	0.9213	0.9590	0.9793			
+Fear	group37-pseudobulk6	PPPGlut	24hr_Trap	2	304	0	0.9051	0.9502	0.9748			
+Fear	group38-pseudobulk0	PPPGlut	48hr_Trap	2	256	0	0.8782	0.9351	0.9670			
+Fear	group38-pseudobulk1	PPPGlut	48hr_Trap	3	256	0	0.8197	0.9009	0.9492			
+Fear	group38-pseudobulk10	PPPGlut	48hr_Trap	5	256	0	0.8281	0.9060	0.9518			
+Fear	group38-pseudobulk16	PPPGlut	48hr_Trap	3	256	0	0.8690	0.9299	0.9643			
+Fear	group38-pseudobulk25	PPPGlut	48hr_Trap	4	256	0	0.8402	0.9132	0.9556			
+Fear	group38-pseudobulk29	PPPGlut	48hr_Trap	5	256	0	0.7974	0.8873	0.9419			
+Fear	group38-pseudobulk30	PPPGlut	48hr_Trap	3	256	0	0.8707	0.9309	0.9648			
+Fear	group38-pseudobulk31	PPPGlut	48hr_Trap	3	256	0	0.8033	0.8909	0.9439			
+Fear	group38-pseudobulk33	PPPGlut	48hr_Trap	2	256	0	0.8850	0.9390	0.9690			
+Fear	group38-pseudobulk7	PPPGlut	48hr_Trap	9	256	0	0.9182	0.9574	0.9784			
+Fear	group38-pseudobulk8	PPPGlut	48hr_Trap	2	256	0	0.8858	0.9394	0.9693			
+Fear	group42-pseudobulk0	DG	10d_Trap	6	273	9	0.8863	0.9397	0.9694	0.9568	0.9779	0.9889
+Fear	group42-pseudobulk11	DG	10d_Trap	2	273	9	0.8960	0.9452	0.9722	0.9054	0.9504	0.9749
+Fear	group42-pseudobulk13	DG	10d_Trap	3	273	9	0.8891	0.9413	0.9702	0.9525	0.9757	0.9878
+Fear	group42-pseudobulk17	DG	10d_Trap	3	273	9	0.9142	0.9552	0.9773	0.9384	0.9682	0.9840
+Fear	group42-pseudobulk4	DG	10d_Trap	4	273	9	0.9209	0.9588	0.9792	0.9305	0.9640	0.9818
+Fear	group42-pseudobulk8	DG	10d_Trap	3	273	9	0.8970	0.9457	0.9725	0.9101	0.9529	0.9762
+Fear	group43-pseudobulk1	DG	24hr_Trap	2	293	10	0.9149	0.9556	0.9775	0.9436	0.9710	0.9854
+Fear	group43-pseudobulk14	DG	24hr_Trap	3	293	10	0.8777	0.9349	0.9669	0.7452	0.8540	0.9241
+Fear	group43-pseudobulk16	DG	24hr_Trap	2	293	10	0.8970	0.9457	0.9725	0.9549	0.9769	0.9884
+Fear	group43-pseudobulk17	DG	24hr_Trap	3	293	10	0.9071	0.9513	0.9753	0.9166	0.9565	0.9780
+Fear	group43-pseudobulk25	DG	24hr_Trap	12	293	10	0.9241	0.9605	0.9801	0.9811	0.9905	0.9952
+Fear	group43-pseudobulk26	DG	24hr_Trap	7	293	10	0.9342	0.9660	0.9828	0.9635	0.9814	0.9907
+Fear	group43-pseudobulk27	DG	24hr_Trap	2	293	10	0.9224	0.9597	0.9796	0.9602	0.9797	0.9898
+Fear	group43-pseudobulk28	DG	24hr_Trap	3	293	10	0.8619	0.9258	0.9622	0.8236	0.9033	0.9504
+Fear	group43-pseudobulk29	DG	24hr_Trap	6	293	10	0.9277	0.9625	0.9811	0.9572	0.9781	0.9890
+Fear	group43-pseudobulk30	DG	24hr_Trap	3	293	10	0.9280	0.9626	0.9811	0.9385	0.9683	0.9840
+Fear	group43-pseudobulk32	DG	24hr_Trap	3	293	10	0.9058	0.9506	0.9750	0.9016	0.9482	0.9738
+Fear	group43-pseudobulk36	DG	24hr_Trap	2	293	10	0.9286	0.9630	0.9813	0.9505	0.9746	0.9872
+Fear	group43-pseudobulk6	DG	24hr_Trap	2	293	10	0.9178	0.9571	0.9783	0.8619	0.9258	0.9622
+Fear	group43-pseudobulk8	DG	24hr_Trap	3	293	10	0.9278	0.9626	0.9811	0.9796	0.9897	0.9948
+Fear	group44-pseudobulk1	DG	48hr_Trap	5	248	11	0.8568	0.9229	0.9607	0.9099	0.9528	0.9761
+Fear	group44-pseudobulk10	DG	48hr_Trap	2	248	11	0.8639	0.9270	0.9628	0.9461	0.9723	0.9861
+Fear	group44-pseudobulk12	DG	48hr_Trap	3	248	11	0.8904	0.9420	0.9706	0.9035	0.9493	0.9743
+Fear	group44-pseudobulk14	DG	48hr_Trap	2	248	11	0.9334	0.9655	0.9826	0.9571	0.9781	0.9890
+Fear	group44-pseudobulk16	DG	48hr_Trap	2	248	11	0.8813	0.9369	0.9679	0.9155	0.9559	0.9777
+Fear	group44-pseudobulk2	DG	48hr_Trap	3	248	11	0.8265	0.9050	0.9513	0.9319	0.9648	0.9822
+Fear	group44-pseudobulk22	DG	48hr_Trap	2	248	11	0.8108	0.8955	0.9463	0.9937	0.9968	0.9984
+Fear	group44-pseudobulk26	DG	48hr_Trap	2	248	11	0.8918	0.9428	0.9710	0.9176	0.9570	0.9783
+Fear	group44-pseudobulk27	DG	48hr_Trap	2	248	11	0.8777	0.9349	0.9669	0.8612	0.9254	0.9620
+Fear	group44-pseudobulk29	DG	48hr_Trap	3	248	11	0.8764	0.9341	0.9665	0.7752	0.8734	0.9345
+Fear	group49-pseudobulk1	OtherNonN	10d_Trap	4	318	0	0.8231	0.9029	0.9502			
+Fear	group50-pseudobulk1	OtherNonN	24hr_Trap	4	331	0	0.8789	0.9355	0.9672			
+Fear	group51-pseudobulk0	OtherNonN	48hr_Trap	5	286	0	0.8751	0.9334	0.9661			
+Fear	group6-pseudobulk0	CGEGaba	24hr_Trap	3	334	0	0.7624	0.8652	0.9301			
+Fear	group6-pseudobulk2	CGEGaba	24hr_Trap	5	334	0	0.8415	0.9139	0.9560			
+Fear	group6-pseudobulk5	CGEGaba	24hr_Trap	4	334	0	0.8440	0.9154	0.9568			
+Fear	group7-pseudobulk0	CGEGaba	10d_Trap	3	306	6	0.8074	0.8934	0.9452	0.9945	0.9972	0.9986
+Fear	group7-pseudobulk1	CGEGaba	10d_Trap	3	306	6	0.8812	0.9368	0.9679	0.9555	0.9773	0.9886
+Fear	group7-pseudobulk10	CGEGaba	10d_Trap	2	306	6	0.9076	0.9516	0.9755	0.9773	0.9885	0.9942
+Fear	group8-pseudobulk10	CGEGaba	48hr_Trap	2	293	1	0.9142	0.9552	0.9773			
+Fear	group8-pseudobulk2	CGEGaba	48hr_Trap	2	293	1	0.8855	0.9393	0.9692			
+Fear	group8-pseudobulk4	CGEGaba	48hr_Trap	3	293	1	0.8361	0.9107	0.9543			
+Fear	group8-pseudobulk6	CGEGaba	48hr_Trap	4	293	1	0.8684	0.9296	0.9641			

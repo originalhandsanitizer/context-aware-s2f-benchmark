@@ -1,0 +1,24 @@
+__pycache__/
+*.pyc
+*.bak*
+logs/
+claims/
+preds/
+out/
+out_train/
+runs/
+ckpt_snap/
+*.png
+*.pdf
+*.log
+# local data, weights and environments
+/bolerodata/
+/hf/
+/wmb/
+/ref_ucsc/
+/external/
+/venv/
+/scooby_venv/
+/de_venv/
+ag2_bench/venv/
+scooby_bench/data/

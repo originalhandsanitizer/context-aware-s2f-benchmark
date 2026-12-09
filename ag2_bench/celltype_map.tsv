@@ -1,0 +1,22 @@
+celltype	condition	biosample_name	sc_atac	sc_gene_expression	candidates_offered
+B1 B	UBERON:0002371_CL:0000819	bone marrow B-1 B cell	observed	observed	UBERON:0002371_CL:0000819
+CD14+ Mono	UBERON:0002371_CL:0001054	bone marrow CD14-positive monocyte	observed	observed	UBERON:0002371_CL:0001054
+CD16+ Mono	UBERON:0002371_CL:0002396	bone marrow CD14-low, CD16-positive monocyte	observed	observed	UBERON:0002371_CL:0002396
+CD4+ T activated	UBERON:0002371_CL:0000896	bone marrow activated CD4-positive, alpha-beta T cell	observed	observed	UBERON:0002371_CL:0000896
+CD4+ T naive	UBERON:0002371_CL:0000895	bone marrow naive thymus-derived CD4-positive, alpha-beta T cell	observed	observed	UBERON:0002371_CL:0000895
+CD8+ T activated	UBERON:0002371_CL:0000906	bone marrow activated CD8-positive, alpha-beta T cell	observed	observed	UBERON:0002371_CL:0000906
+CD8+ T naive	UBERON:0002371_CL:0000900	bone marrow naive thymus-derived CD8-positive, alpha-beta T cell	observed	observed	UBERON:0002371_CL:0000900
+Early Lymphoid	UBERON:0002371_CL:0000838	bone marrow lymphoid lineage restricted progenitor cell	observed	observed	UBERON:0002371_CL:0000838
+Erythroblast	UBERON:0002371_CL:0000765	bone marrow erythroblast	observed	observed	UBERON:0002371_CL:0000765
+G/M prog	UBERON:0002371_CL:0000557	bone marrow granulocyte monocyte progenitor cell	observed	observed	UBERON:0002371_CL:0000557
+HSC	UBERON:0002371_CL:0000037	bone marrow hematopoietic stem cell	observed	observed	UBERON:0002371_CL:0000037
+ILC	UBERON:0002371_CL:0001065	bone marrow innate lymphoid cell	observed	observed	UBERON:0002371_CL:0001065
+MK/E prog	UBERON:0002371_CL:0000050	bone marrow megakaryocyte-erythroid progenitor cell	observed	observed	UBERON:0002371_CL:0000050
+NK	UBERON:0002371_CL:0000623	bone marrow natural killer cell	observed	observed	UBERON:0002371_CL:0000623
+Naive CD20+ B	UBERON:0002371_CL:0000788	bone marrow naive B cell	observed	observed	UBERON:0002371_CL:0000788
+Normoblast	UBERON:0002371_CL:0000552	bone marrow orthochromatic erythroblast	observed	observed	UBERON:0002371_CL:0000552
+Plasma	UBERON:0002371_CL:0000786	bone marrow plasma cell	observed	observed	UBERON:0002371_CL:0000786
+Proerythroblast	UBERON:0002371_CL:0000547	bone marrow proerythroblast	observed	observed	UBERON:0002371_CL:0000547
+Transitional B	UBERON:0002371_CL:0000818	bone marrow transitional stage B cell	observed	observed	UBERON:0002371_CL:0000818
+cDC2	UBERON:0002371_CL:0000990	bone marrow conventional dendritic cell	observed	observed	UBERON:0002371_CL:0000990
+pDC	UBERON:0002371_CL:0000784	bone marrow plasmacytoid dendritic cell	observed	observed	UBERON:0002371_CL:0000784
