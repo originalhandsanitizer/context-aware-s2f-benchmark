@@ -73,7 +73,7 @@ def b10m_gene(pattern, CT, G):
 def fold3():
     CT, rna, atac = sc.load(); PK, G = atac["feat"], rna["feat"]; n, R, GD = len(PK), cf.R, cf.GD; a2 = ag2(f"{B}/ag2_bench", CT, PK, G, 3)
     A = [("scooby", atac["scooby"]), ("ablation", sf.load_retrained(f"{R}/preds/nosignal-clean-rep0-e20-none_*.npz", CT, n)),
-         ("dna_only", sf.load_retrained(f"{R}/preds/signal-clean-rep0-e20-none_*.npz", CT, n)), ("signal_aware", sf.load_retrained(f"{R}/preds/signal-clean-rep0-e20-ref_*.npz", CT, n)),
+         ("dna_only", sf.load_retrained(f"{R}/preds/signal-clean-rep0-e20-none_*.npz", CT, n)), ("signal_aware", sf.load_retrained(f"{R}/preds/signal-clean-rep0-e20-refp0_*.npz", CT, n)),
          ("b10m", sf.load_retrained(f"{R}/preds/b10m_bin_*.npz", CT, n))] + [(a, Pa) for a, Pa, _ in a2] + [("average", atac["reference"])]
     T = atac["T"]; atac_ = (A, T, (PK.set == "S").values & np.isfinite(T).all(1), s2.ag_train_window(PK.Chromosome.values, PK.Start.values, PK.End.values))
     n = len(G); T = rc.bolero_truth(CT, G)
@@ -88,7 +88,7 @@ def fold4(CT):
     S = f"{F}/sets"; PK = pd.read_csv(f"{S}/peaks.tsv", sep="\t"); G = pd.read_pickle(f"{S}/genes.pkl"); n = len(PK); a2 = ag2(f"{F}/ag2", CT, PK, G, 4)
     rep = lambda v: np.repeat(np.load(v)[:, None], len(CT), 1)
     A = [("scooby", sf.load_scooby_like(f"{P4}/scooby_tiles_*.npz", CT, n)), ("ablation", sf.load_retrained(f"{P4}/atac-nosignal-none_*.npz", CT, n)),
-         ("dna_only", sf.load_retrained(f"{P4}/atac-signal-none_*.npz", CT, n)), ("signal_aware", sf.load_retrained(f"{P4}/atac-signal-ref_*.npz", CT, n)),
+         ("dna_only", sf.load_retrained(f"{P4}/atac-signal-none_*.npz", CT, n)), ("signal_aware", sf.load_retrained(f"{P4}/atac-signal-refp0_*.npz", CT, n)),
          ("b10m", sf.load_retrained(f"{P4}/b10m_bin_*.npz", CT, n))] + [(a, Pa) for a, Pa, _ in a2] + [("average", rep(f"{S}/atac_reference.npy"))]
     T = np.load(f"{S}/atac_truth.npy"); atac_ = (A, T, (PK.set == "S").values & np.isfinite(T).all(1), s2.ag_train_window(PK.Chromosome.values, PK.Start.values, PK.End.values))
     n = len(G); T = rc.bolero_truth(CT, G)

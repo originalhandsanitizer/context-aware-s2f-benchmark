@@ -80,11 +80,12 @@ The full pipeline needs a SLURM cluster with GPUs. The steps below are in the or
 3. Bolero pseudobulks with one cell type each and no shared metacell. `bmmc_fold3/make_records.py`.
 4. Retrain Bolero with test fold 3 and validation fold 4. `bmmc_fold3/train.sbatch clean 0` for the model trained with the reference signal, and `train.sbatch clean 0 --no-signal` for the ablation. `bmmc_fold3/watch.py` copies the best checkpoint and writes the inference task list.
 5. Retrain the gene head. `bmmc_fold3/gene/make_gene_table.py`, then `gene/train_gene.sbatch --arm signal|nosignal --max-epochs 20`.
-6. Inference on fold 3. `bmmc_fold3/infer_worker.sh` for ATAC, `bmmc_fold3/gene/gene_worker.sbatch` for RNA, `bmmc_fold3/infer_b10m.sbatch` and `scooby_bench/tasks_bolero*.txt` for Bolero-10M.
-7. Fold 4. `fold4/prep_fold4.py`, then `fold4/worker.sbatch` runs `fold4/tasks.txt` for every model.
-8. AlphaGenome 2. In `ag2_bench/`, run `ag2_conditions.py`, `make_windows.py`, `make_cells.py`, then `run_ag2.py --arm ref` and `run_ag2.py --arm cells`. For fold 4, repeat `make_windows.py` and `run_ag2.py` with `AG2_ROOT=fold4/ag2 BENCH_SETS=fold4/sets BENCH_FOLD=4`.
-9. Scores. `RESCORE=1 python fold4/compare_folds.py` writes `fold4/cache/scores_*.pkl`.
-10. Figures. `python fold4/blog_figures.py`.
+6. Reference signal of the retrained Bolero. `scooby_ref/refcheck/build_p0_track.py`.
+7. Inference on fold 3. `bmmc_fold3/infer_worker.sh` for ATAC (then `bmmc_fold3/refp0_rerun.sbatch` for the signal-aware mode on both folds), `bmmc_fold3/gene/gene_worker.sbatch` for RNA, `bmmc_fold3/infer_b10m.sbatch` and `scooby_bench/tasks_bolero*.txt` for Bolero-10M.
+8. Fold 4. `fold4/prep_fold4.py`, then `fold4/worker.sbatch` runs `fold4/tasks.txt` for every model.
+9. AlphaGenome 2. In `ag2_bench/`, run `ag2_conditions.py`, `make_windows.py`, `make_cells.py`, then `run_ag2.py --arm ref` and `run_ag2.py --arm cells`. For fold 4, repeat `make_windows.py` and `run_ag2.py` with `AG2_ROOT=fold4/ag2 BENCH_SETS=fold4/sets BENCH_FOLD=4`.
+10. Scores. `RESCORE=1 python fold4/compare_folds.py` writes `fold4/cache/scores_*.pkl`.
+11. Figures. `python fold4/blog_figures.py`.
 
 ### B. Unseen cell state (Figure 4)
 
@@ -120,7 +121,7 @@ Scores are computed inside each fold and then averaged over folds 3 and 4.
 - Some inputs were made by hand or by one-off commands, so no script here rewrites them. They are included as files. These are the task lists, `bmmc_fold3/cells.pkl` (cell to metacell and cell type), `bmmc_fold3/b10m_states_disjoint.joblib`, `scooby_bench/sets/` (pseudobulk purity, model inputs of Bolero-10M, the list of genes used), `ag2_bench/celltype_map.tsv`, and the shuffled and random AP-1 tables and model inputs in `stim_ap1/`.
 - The task lists are the ones that were run. They also contain runs that the figures do not use (for example earlier checkpoints, and the EE and Stress datasets).
 - For the RNA shuffled and random AP-1 settings with the control embedding, the AP-1 value was drawn once per cell type and group. In every other setting it is one value per stimulated pseudobulk.
-- For the retrained Bolero, the reference signal of the RNA predictions is a track built from the retraining pseudobulks by `scooby_ref/refcheck/build_p0_track.py`. The ATAC predictions and Bolero-10M use the `reference.bw` released by the authors.
+- For the retrained Bolero, the reference signal is summed over the 861 metacells of the retraining pseudobulks. The track is built by `scooby_ref/refcheck/build_p0_track.py`. The RNA predictions use it by default. The ATAC predictions use it through `bmmc_fold3/refp0_rerun.sbatch`, which reruns the signal-aware tasks of `bmmc_fold3/tasks.txt` and `fold4/tasks.txt` with this track. Bolero-10M uses the `reference.bw` released by the authors.
 - Some helper scripts are imported only for a constant or one function, and import heavy packages (`state_viz/`, `scooby2/compare_scooby2.py`). They are kept so that the code runs as it was run.
 - `bench/env.sh` has one library path of the cluster the work was done on. Change it for your system.
 - AlphaGenome 2 is run through its API. The responses may change if the service changes.
